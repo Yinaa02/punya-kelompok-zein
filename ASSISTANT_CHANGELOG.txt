@@ -1,0 +1,13 @@
+
+Assistant modifications:
+- Migration: database/migrations/2025_11_30_010142_add_role_and_phone_to_users_table.php
+- Middleware: app/Http/Middleware/IsAdmin.php
+- Kernel updated: app/Http/Kernel.php (registered 'is_admin' route middleware)
+- Blade login/profile replacement: edited 0 files
+- Routes appended: routes/web.php
+- Views added: resources/views/profile.blade.php, resources/views/admin.blade.php
+
+Run locally:
+composer install
+php artisan migrate
+php artisan serve
